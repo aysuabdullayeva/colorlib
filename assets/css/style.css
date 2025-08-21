@@ -1,0 +1,689 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style-type: none;
+    box-sizing: border-box;
+}
+
+header {
+    .headerContainer {
+        width: 75%;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        padding: 1.5rem;
+
+        nav {
+            ul {
+                display: flex;
+                width: 500px;
+                display: flex;
+                justify-content: space-around;
+
+                li {
+
+                    a {
+                        font-size: 1.2rem;
+                        color: black;
+                    }
+                }
+
+                .shop {
+                    position: relative;
+
+                    .miniMenu {
+                        position: absolute;
+
+                        ul {
+                            background-color: red;
+                            display: flex;
+                            flex-direction: column;
+                        }
+                    }
+                }
+            }
+        }
+
+        #menuBtn, .miniMenu {
+            display: none;
+        }
+
+        .otherProperties {
+            display: flex;
+            gap: 1rem;
+
+            &:hover {
+                cursor: pointer;
+            }
+
+            i {
+                font-size: 1.2rem;
+            }
+
+            .basket {
+                position: relative;
+
+                #specialCount {
+                    position: absolute;
+                    font-size: 10px;
+                    background-color: red;
+                    border-radius: 50%;
+                    width: 20px;
+                    height: 20px;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    color: white;
+                    top: -10px;
+                    right: -10px;
+
+                }
+            }
+        }
+
+    }
+}
+
+#homeSection {
+    height: 100vh;
+    background-color: #ECFDFF;
+    position: relative;
+
+    .homeFooter {
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        display: flex;
+        justify-content: center;
+        padding: 30px;
+        gap: 15px;
+        width: 300px;
+        font-weight: bold;
+        background-color: white;
+    }
+
+    .homeSectioncontainer {
+        width: 80%;
+        height: 100%;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        .homeSectionTextContainer {
+            width: 70%;
+
+            h1 {
+                font-size: 66px;
+                width: 70%;
+                margin: 20px 0;
+                text-transform: capitalize;
+                font-weight: bold;
+                font-family: "Poppins", sans-serif;
+            }
+
+            p {
+                font-family: "Poppins", sans-serif;
+                font-size: 15px;
+                margin: 20px 0;
+                width: 70%;
+                line-height: 25px;
+                color: black;
+                opacity: 0.7;
+            }
+
+            button {
+                /* bax */
+                background: linear-gradient(90deg, #ff005a, #ffba00);
+                background-size: 200% 100%;
+                background-position: left center;
+                transition: background-position 1s ease;
+                border: none;
+                border-radius: 8px;
+                padding: 20px 30px;
+                margin: 20px 0;
+                color: white;
+                width: 150px;
+                font-size: 18px;
+                cursor: pointer;
+
+                &:hover {
+                    background-position: right center;
+                }
+            }
+        }
+    }
+}
+
+#featuredSection {
+    height: 100vh;
+
+    .featuredSectionContainer {
+        width: 80%;
+        height: 100%;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+
+        h3 {
+            text-align: center;
+            margin: 25px;
+            padding: 20px;
+            font-weight: bold;
+            font-size: 35px;
+        }
+
+        .featuredSectionBoxesContainer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            img {
+                height: 370px;
+            }
+
+            .featuredSectionBox1 {
+                display: flex;
+                background-color: #F8FBFF;
+                width: 58%;
+                height: 400px;
+                padding-top: 20px;
+
+                /* bax */
+                .spanHoverClass {
+                    position: relative;
+                    bottom: 40px;
+                }
+
+                .spanHoverClass span {
+                    position: absolute;
+                    top: 0;
+                    visibility: hidden;
+                    transition: 0.5s;
+                    opacity: 0;
+                    padding-top: 0;
+                    font-weight: bold;
+                }
+
+                &:hover {
+                    .spanHoverClass span {
+                        visibility: visible;
+                        opacity: 1;
+                        top: 10px;
+                    }
+                }
+
+            }
+
+            .featuredSectionBox2 {
+                background-color: #F8FBFF;
+                width: 40%;
+                display: flex;
+                height: 400px;
+                padding-top: 20px;
+
+                .spanHoverClass {
+                    position: relative;
+                    bottom: 40px;
+
+                    span {
+                        position: absolute;
+                        top: 0;
+                        visibility: hidden;
+                        transition: 0.5s;
+                    }
+                }
+
+                &:hover {
+                    .spanHoverClass span {
+                        visibility: visible;
+                        top: 10px;
+                    }
+                }
+            }
+
+            .featuredSectionBoxText {
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                padding: 20px;
+
+
+                span {
+                    padding: 10px;
+                    margin: 10px;
+                    font-size: 18px;
+
+                }
+
+                h5 {
+                    margin: 10px;
+                    padding: 10px;
+                    font-size: 25px;
+                    font-weight: bold;
+
+                }
+
+                .spanHover {
+                    color: #ff3368;
+                    font-weight: bold;
+                    font-size: 20px;
+                    letter-spacing: 1px;
+                    /* display: none; */
+
+                }
+
+            }
+
+        }
+    }
+
+}
+
+#awesomeSection {
+    .awesomeSectionContainer {
+        width: 80%;
+        margin: 0 auto;
+    }
+
+    .headTitle {
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        margin: 1rem 0;
+        align-items: center;
+    }
+
+    .awesomeSectionHeader {
+        display: flex;
+        width: 25%;
+        justify-content: space-around;
+        padding: 20px;
+        align-items: end;
+
+        h3 {
+            font-size: 35px;
+            letter-spacing: 1.5px;
+        }
+
+        span {
+            font-size: 20px;
+            opacity: 0.5;
+            font-weight: bold;
+        }
+    }
+
+    .nextPrevious {
+        text-align: end;
+        font-weight: bold;
+        font-size: 17px;
+        display: flex;
+        align-items: end;
+        height: 5rem;
+        gap: 1rem;
+    }
+
+
+    .awesomeSectionBoxesContainer {
+        .awesomeSectionTopBoxesContainer {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            height: 30rem;
+            padding-bottom: 20px;
+        }
+
+        .awesomeSectionBottomBoxesContainer {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .awesomeSectionBox {
+            position: relative;
+            height: 30rem;
+
+            img {
+                object-fit: cover;
+            }
+
+            &:hover {
+                .awesomeHover {
+                    display: flex;
+                    animation: boxAnime 1s ease forwards;
+                }
+            }
+
+            h4 {
+                padding: 20px 0;
+                font-size: 18px;
+
+            }
+
+            h3 {
+                margin-bottom: 15px;
+                font-weight: lighter;
+            }
+        }
+
+        .awesomeHover {
+            justify-content: space-between;
+            padding: 15px;
+            text-transform: uppercase;
+            font-size: 18px;
+            display: none;
+            position: absolute;
+            width: 100%;
+            bottom: 0;
+
+            a {
+                color: red;
+            }
+        }
+    }
+}
+
+@keyframes headerAnime {
+    from {
+        height: 0;
+        background-color: green;
+    }
+
+    to {
+        height: auto;
+        background-color: rgb(0, 19, 128);
+
+    }
+}
+
+@keyframes boxAnime {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+        transition: 1s;
+        width: 85%;
+        margin-left: 1rem;
+    }
+}
+
+#lastSection {
+    background-color: #ECFDFF;
+
+    .lastSectionContainer {
+        width: 80%;
+        margin: 0 auto;
+        /* height: 100vh;/ */
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        h2 {
+            font-size: 55px;
+            font-weight: bold;
+            width: 65%;
+            margin-bottom: 20px;
+        }
+
+        .lastSectionContent {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center
+        }
+
+        .lastSectionDate {
+            display: flex;
+            justify-content: space-around;
+            gap: 20px;
+            margin: 27px 0;
+            width: 500px;
+
+
+            .dates {
+                border-right: 1px solid rgb(200, 198, 198);
+                padding-right: 30px;
+
+                span {
+                    font-weight: bold;
+                    opacity: 0.6;
+                    font-size: 15px;
+                }
+
+                h3 {
+                    font-size: 35px;
+                    font-weight: 900;
+                    color: black;
+
+                }
+            }
+        }
+    }
+
+    form {
+        input {
+            border: none;
+            padding: 20px;
+            width: 300px;
+            outline: none;
+            border-radius: 5px;
+        }
+    }
+
+    button {
+        background-color: #FF1B4D;
+        border: none;
+        border-radius: 5px;
+        padding: 20px;
+        color: white;
+        width: 150px;
+        font-size: 15px;
+        margin: 20px 0;
+
+        &:hover {
+            cursor: pointer;
+            transition: 1s all;
+        }
+
+    }
+}
+
+footer {
+    height: 250px;
+    padding: 20px 0;
+
+    .footerContainer {
+        width: 75%;
+        margin: 0 auto;
+    }
+
+    .columnsContainer {
+        display: flex;
+        justify-content: space-between;
+        height: 150px;
+
+        h5 {
+            font-size: 18px;
+            margin: 15px 0;
+
+        }
+
+        h6 {
+            padding-bottom: 12px;
+        }
+
+        h6 a {
+            color: black;
+            opacity: 0.4;
+            font-size: 15px;
+
+        }
+
+        form {
+            input {
+                border: none;
+                padding: 10px;
+                width: 250px;
+                outline: none;
+                border-radius: 5px;
+                background-color: #F9F9FE;
+            }
+
+            button {
+                background-color: #FF3368;
+                border: none;
+                border-radius: 8px;
+                padding: 10px;
+                margin: 20px 0;
+                width: 150px;
+                font-size: 15px;
+                color: white;
+
+
+                &:hover {
+                    cursor: pointer;
+                    transition: 1s all;
+                }
+
+            }
+        }
+    }
+
+    .footerEnd {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 15px;
+        height: 100px;
+
+        span {
+            opacity: 0.5;
+            font-size: 17px;
+
+        }
+
+        a {
+            color: red;
+            /* opacity: 1; */
+        }
+    }
+
+    .footerIconsContainer {
+        padding: 10px;
+        width: 150px;
+        display: flex;
+        justify-content: space-between;
+        opacity: 0.5;
+    }
+
+}
+
+@media(max-width:992px) {
+    .headerContainer {
+        width: 100%;
+        justify-content: space-between;
+        gap: 20px;
+
+        nav {
+            display: none;
+
+        }
+
+        #specialCount {
+            font-size: 10px !important;
+            width: 15px !important;
+            height: 15px !important;
+        }
+
+        #menuBtn {
+            display: block;
+            font-size: 1.3rem;
+        }
+
+        .otherProperties {
+            gap: 10px;
+        }
+    }
+
+
+    .homeSectioncontainer {
+        flex-wrap: wrap;
+    }
+
+    .featuredSectionBoxesContainer {
+        flex-wrap: wrap;
+    }
+
+    .featuredSectionBox1 {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .featuredSectionBox2 {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .lastSectionContainer {
+        flex-wrap: wrap;
+
+        h2 {
+            font-size: 30px !important;
+        }
+    }
+
+
+    .featuredSectionHeader {
+        width: 500px;
+    }
+
+    .homeSectionImage {
+        img {
+            width: 100%;
+        }
+    }
+
+    nav {
+        display: none;
+    }
+
+
+    .awesomeSectionTopBoxesContainer,
+    .awesomeSectionBottomBoxesContainer {
+        flex-wrap: wrap;
+        height: auto;
+    }
+
+    footer {
+        .columnsContainer {
+            flex-wrap: wrap;
+            height: auto;
+        }
+    }
+
+    .lastSectionDate {
+        flex-wrap: wrap;
+
+    }
+
+    form {
+        flex-wrap: wrap;
+    }
+
+}
+
+@media(max-width: 600px) {
+    .featuredSectionBox1 {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .featuredSectionBox2 {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
